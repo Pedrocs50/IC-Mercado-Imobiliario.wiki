@@ -8,22 +8,29 @@
 
 ## 1. Pauta e Objetivos (O que preparar ANTES da reunião)
 
-Definir o Objetivo da reunião.
+**Objetivo Principal:** [Descrever em uma frase o que se espera alcançar com esta reunião]
 
 * **Tópicos para Discussão:**
-    * [ ] .
+    * [ ] Tópico 1 (Ex: Apresentar organização do GitHub)
+    * [ ] Tópico 2 (Ex: Validar escopo dos dados)
+    * [ ] Tópico 3...
 
 * **Dúvidas a serem esclarecidas:**
-    * _Pergunta 1: Adicionar a pergunta_
+    * _Pergunta 1: [Adicionar sua pergunta aqui]_
+    * _Pergunta 2: ..._
 
 ---
 
-## 2. Anotações da Reunião (O que preencher DURANTE a reunião)
+## 2. Anotações e Decisões (O que preencher DURANTE a reunião)
 
-* **Titulo:**
-    * _Subtitulo..._
+* **Sobre o Tópico 1:**
+    * _[Anotar aqui as decisões, feedback e pontos importantes discutidos sobre o primeiro tópico da pauta]_
 
-Feedback:
+* **Sobre o Tópico 2:**
+    * _[Anotar aqui as decisões, feedback e pontos importantes discutidos sobre o segundo tópico da pauta]_
+
+* **Outras Anotações / Feedback Geral:**
+    * _[Espaço para anotações que não se encaixam nos tópicos acima]_
 
 ---
 
@@ -32,10 +39,11 @@ Feedback:
 Esta seção resume as tarefas e responsabilidades definidas para a próxima etapa.
 
 * **Ações para Pedro (Aluno):**
-    * [ ] **Tarefa 1:** **Prazo:** X/X/X.
+    * [ ] **Tarefa 1:** [Descrever a ação aqui]. **Prazo:** X/X/X.
+    * [ ] **Tarefa 2:** [Descrever a ação aqui]. **Prazo:** X/X/X.
 
 * **Ações para Prof. Tardelli (Orientador):**
-    * [ ] **Tarefa 1:**
+    * [ ] **Tarefa 1:** [Descrever a ação aqui].
 
 * **Próxima Reunião:**
     * **Data Provisória:** [Definir data, ex: Final de Outubro/2025].
