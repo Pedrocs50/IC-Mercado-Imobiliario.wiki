@@ -56,17 +56,6 @@ Este documento serve como a fonte de verdade para delimitar as fronteiras da an�
     * `vagas_garagem` (Numérico): Quantidade de vagas de garagem.
     * `tipo_imovel` (Categórico): Ex: "Casa", "Apartamento".
 
-### 4.2. Dados Macroeconômicos (Variáveis Independentes/Explicativas)
-
-* **Fonte:** APIs públicas do Banco Central (SGS) e IBGE (SIDRA).
-
-| Variável                 | Fonte         | Código da Série (se aplicável) | Frequência | Justificativa de Inclusão                                         |
-| :----------------------- | :------------ | :----------------------------- | :--------- | :---------------------------------------------------------------- |
-| **Taxa SELIC (Meta)** | Banco Central | 432                            | Mensal     | Principal taxa de juros, influencia o custo do crédito imobiliário. |
-| **IPCA (Inflação)** | Banco Central | 433                            | Mensal     | Mede a inflação, impactando o poder de compra e o valor real.     |
-| **CUB/m² - SP** | IBGE / SindusCon | A ser pesquisado               | Mensal     | Custo Unitário Básico da Construção, proxy para custos do setor.  |
-| **Taxa de Desemprego** | IBGE (PNAD)   | A ser pesquisado               | Trimestral | Influencia a capacidade de compra e a confiança do consumidor.    |
-
 ---
 
 ## 5. Fora do Escopo
